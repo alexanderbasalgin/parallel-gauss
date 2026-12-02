@@ -1,0 +1,7 @@
+bin/
+__pycache__/
+tests/data/
+tests/data_matlab/
+tests/out*/
+matlab/data/
+.playwright-mcp/
