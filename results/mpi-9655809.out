@@ -1,0 +1,130 @@
+date: 2026-12-20T23:24:45+0300
+host: n06p002  job: 9655809  nodes: n06p[002-004]
+Thread(s) per core:    2
+Core(s) per socket:    24
+Socket(s):             2
+NUMA node(s):          2
+Model name:            Intel(R) Xeon(R) Platinum 8268 CPU @ 2.90GHz
+L3 cache:              36608K
+              total        used        free      shared  buff/cache   available
+Mem:            187          13         172           0           2         172
+gcc (GCC) 11.2.0
+mpirun (Open MPI) 4.1.6
+numpy 2.4.6 mpi4py 4.1.2
+RESULT impl=mpi n=2000 p=1 time=0.973374 gflops=5.487 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=1 time=0.964365 gflops=5.539 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=1 time=0.958934 gflops=5.570 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=2 time=0.721104 gflops=7.407 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=2 time=0.648790 gflops=8.233 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=2 time=0.750812 gflops=7.114 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=4 time=0.398211 gflops=13.413 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=4 time=0.393473 gflops=13.575 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=4 time=0.409277 gflops=13.051 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=8 time=0.234572 gflops=22.771 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=8 time=0.235176 gflops=22.712 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=8 time=0.237254 gflops=22.513 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=16 time=0.166739 gflops=32.034 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=16 time=0.156165 gflops=34.203 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=16 time=0.161488 gflops=33.076 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=28 time=0.137863 gflops=38.744 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=28 time=0.141972 gflops=37.622 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=28 time=0.136313 gflops=39.184 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=32 time=0.128365 gflops=41.611 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=32 time=0.132483 gflops=40.317 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=32 time=0.133194 gflops=40.102 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=48 time=0.148068 gflops=36.074 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=48 time=0.150333 gflops=35.530 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=48 time=0.148738 gflops=35.911 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=56 time=0.680405 gflops=7.850 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=56 time=0.678263 gflops=7.875 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=56 time=0.673744 gflops=7.928 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=64 time=0.329859 gflops=16.193 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=64 time=0.314499 gflops=16.984 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=64 time=0.327938 gflops=16.288 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=84 time=0.748108 gflops=7.140 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=84 time=0.733338 gflops=7.284 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=84 time=0.733538 gflops=7.282 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=96 time=0.577083 gflops=9.256 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=96 time=0.575865 gflops=9.275 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=96 time=0.571904 gflops=9.340 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=112 time=0.354077 gflops=15.085 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=112 time=0.341341 gflops=15.648 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=2000 p=112 time=0.354982 gflops=15.047 resid=1.547e-15 hpl=3.484e-03 err=2.242e-12 status=ok
+RESULT impl=mpi n=4000 p=1 time=12.429965 gflops=3.435 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=1 time=12.482316 gflops=3.421 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=1 time=12.521735 gflops=3.410 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=2 time=8.702282 gflops=4.907 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=2 time=7.195998 gflops=5.934 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=2 time=8.592330 gflops=4.969 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=4 time=4.675923 gflops=9.132 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=4 time=4.714991 gflops=9.056 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=4 time=4.627165 gflops=9.228 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=8 time=3.086016 gflops=13.836 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=8 time=3.102814 gflops=13.761 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=8 time=3.119766 gflops=13.686 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=16 time=2.336841 gflops=18.272 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=16 time=2.362163 gflops=18.076 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=16 time=2.372504 gflops=17.997 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=28 time=1.660939 gflops=25.708 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=28 time=1.654554 gflops=25.807 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=28 time=1.666849 gflops=25.616 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=32 time=1.335240 gflops=31.978 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=32 time=1.333460 gflops=32.021 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=32 time=1.323855 gflops=32.253 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=48 time=0.782910 gflops=54.538 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=48 time=0.781466 gflops=54.639 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=48 time=0.766988 gflops=55.671 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=56 time=1.151855 gflops=37.069 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=56 time=1.145142 gflops=37.287 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=56 time=1.151841 gflops=37.070 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=64 time=0.754583 gflops=56.586 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=64 time=0.755739 gflops=56.499 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=64 time=0.751100 gflops=56.848 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=84 time=1.125065 gflops=37.952 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=84 time=1.132722 gflops=37.696 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=84 time=1.125080 gflops=37.952 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=96 time=0.916479 gflops=46.590 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=96 time=0.927579 gflops=46.032 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=96 time=0.923259 gflops=46.248 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=112 time=0.719639 gflops=59.333 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=112 time=0.721491 gflops=59.181 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=4000 p=112 time=0.715226 gflops=59.700 resid=2.989e-15 hpl=3.365e-03 err=2.416e-11 status=ok
+RESULT impl=mpi n=8000 p=1 time=118.253243 gflops=2.888 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=1 time=117.851393 gflops=2.897 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=1 time=118.073449 gflops=2.892 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=2 time=75.491769 gflops=4.523 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=2 time=75.078483 gflops=4.548 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=2 time=74.684181 gflops=4.572 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=4 time=41.951585 gflops=8.139 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=4 time=41.732241 gflops=8.182 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=4 time=36.151301 gflops=9.445 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=8 time=30.277313 gflops=11.278 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=8 time=30.323993 gflops=11.260 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=8 time=30.159093 gflops=11.322 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=16 time=26.174146 gflops=13.046 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=16 time=26.026822 gflops=13.120 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=16 time=26.173021 gflops=13.046 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=28 time=21.625573 gflops=15.790 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=28 time=21.866095 gflops=15.616 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=28 time=21.336556 gflops=16.004 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=32 time=18.043301 gflops=18.925 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=32 time=18.344801 gflops=18.614 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=32 time=18.181706 gflops=18.780 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=48 time=11.425063 gflops=29.887 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=48 time=11.446183 gflops=29.832 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=48 time=11.707000 gflops=29.167 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=56 time=9.920412 gflops=34.420 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=56 time=9.915619 gflops=34.437 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=56 time=10.039274 gflops=34.013 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=64 time=8.137701 gflops=41.960 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=64 time=8.132805 gflops=41.986 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=64 time=8.120445 gflops=42.050 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=84 time=6.338511 gflops=53.871 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=84 time=6.300555 gflops=54.195 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=84 time=6.280457 gflops=54.369 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=96 time=5.310329 gflops=64.301 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=96 time=5.332745 gflops=64.031 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=96 time=5.316194 gflops=64.230 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=112 time=4.247425 gflops=80.393 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=112 time=4.262382 gflops=80.110 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok
+RESULT impl=mpi n=8000 p=112 time=4.247105 gflops=80.399 resid=4.713e-15 hpl=2.653e-03 err=1.690e-11 status=ok

@@ -9,7 +9,8 @@
 #SBATCH --exclusive
 #SBATCH --time=04:00:00
 #SBATCH --output=results/threads-%j.log
-##SBATCH --partition=<раздел>
+#SBATCH --partition=cascade
+#SBATCH --hint=nomultithread
 set -uo pipefail
 cd "${SLURM_SUBMIT_DIR:-.}"
 source bench/env.sh

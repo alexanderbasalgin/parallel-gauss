@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Демонстрация всех 4 реализаций (для записи скринкаста).
 # Запускать на выделенном узле, например:
-#   salloc -N 1 --exclusive -t 00:30:00
+#   salloc -N1 -p cascade --exclusive -t 00:30:00; ssh <узел>
 #   ./demo.sh                    # или N=4000 PLIST="1 4 16 48" ./demo.sh
 set -uo pipefail
 cd "$(dirname "$0")"

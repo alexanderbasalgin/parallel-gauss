@@ -7,8 +7,7 @@
 results/*.csv), берёт медиану времени по повторам и считает
   ускорение S(p) = T(1) / T(p)  (относительно той же реализации на 1 исполнителе),
   эффективность E(p) = S(p) / p.
-Пишет report/img/*.svg и вставляет таблицы и графики в REPORT.md между
-метками <!-- RESULTS:BEGIN --> и <!-- RESULTS:END -->.
+Пишет графики report/img/*.svg и полные таблицы results/summary.md.
 """
 import csv
 import glob
@@ -91,7 +90,8 @@ def line_chart(path, title, subtitle, series, ylabel, ideal=None, ymax=None, log
         yticks = [10 ** e for e in range(int(math.log10(y0)), int(math.log10(y1)) + 1)]
     else:
         y0 = 0.0
-        y1 = max([ymax or 0.0, max(ys) * 1.08] + ([ideal(xmax) * 1.08] if ideal else []))
+        # линия идеала обрезается по данным, иначе до p = 112 она сплющивает реальные кривые
+        y1 = max([ymax or 0.0, max(ys) * (1.3 if ideal else 1.08)])
         ty = lambda v: T + ph - (v - y0) / (y1 - y0) * ph  # noqa: E731
         yticks = nice_ticks(0, y1)
     tx = lambda p: L + (p - x0) / (x1 - x0) * pw  # noqa: E731
@@ -117,11 +117,14 @@ def line_chart(path, title, subtitle, series, ylabel, ideal=None, ymax=None, log
     s.append(f'<text x="16" y="{T + ph / 2}" font-size="12" fill="{INK2}" text-anchor="middle" '
              f'transform="rotate(-90 16 {T + ph / 2})">{ylabel}</text>')
     if ideal:
-        pts = [(p, ideal(p)) for p in (1, xmax)]
+        p_end = xmax  # идеал S = p: доводим до верхнего края графика
+        while p_end > 1 and ideal(p_end) > y1:
+            p_end -= 1
+        pts = [(p, ideal(p)) for p in (1, p_end)]
         d = " ".join(f"{tx(p):.1f},{ty(min(v, y1)):.1f}" for p, v in pts)
         s.append(f'<polyline points="{d}" fill="none" stroke="{AXIS}" stroke-width="1.5" stroke-dasharray="5 4"/>')
         p_last = pts[-1][0]
-        s.append(f'<text x="{tx(p_last) + 8:.1f}" y="{ty(min(ideal(p_last), y1)) + 4:.1f}" font-size="11" '
+        s.append(f'<text x="{tx(p_last) + 6:.1f}" y="{ty(min(ideal(p_last), y1)) + 12:.1f}" font-size="11" '
                  f'fill="{INK2}">идеал</text>')
     labels = []
     for impl, pts in series:
@@ -190,7 +193,7 @@ def main():
             fn = f"{kind}_n{n}.svg"
             if line_chart(os.path.join(img, fn), f"{title}, n = {n}",
                           "все 4 реализации; 1 исполнитель = своя же реализация на p = 1", series, ylabel, **kw):
-                md.append(f"![{title}, n = {n}](report/img/{fn})\n")
+                md.append(f"![{title}, n = {n}](../report/img/{fn})\n")
         for gname, impls in groups:
             t = group_table(res, impls, n)
             if t:
@@ -201,15 +204,10 @@ def main():
         md.append(f"\nЗапусков со статусом не ok: {len(bad)} (не учитывались).")
     block = "\n".join(md)
 
-    rep = os.path.join(ROOT, "REPORT.md")
-    text = open(rep).read()
-    b, e = "<!-- RESULTS:BEGIN -->", "<!-- RESULTS:END -->"
-    if b in text and e in text:
-        text = text.split(b)[0] + b + "\n" + block + "\n" + e + text.split(e)[1]
-        open(rep, "w").write(text)
-        print(f"REPORT.md обновлён ({len(ns)} размеров, {len(paths)} файлов)")
-    else:
-        print(block)
+    out = os.path.join(ROOT, "results", "summary.md")
+    with open(out, "w") as f:
+        f.write("# Результаты замеров\n\n" + block + "\n")
+    print(f"{os.path.relpath(out, ROOT)} и графики report/img/*.svg обновлены ({len(ns)} размеров, {len(paths)} файлов)")
     return 0
 
 

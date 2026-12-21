@@ -7,7 +7,7 @@
 #SBATCH --cpus-per-task=1
 #SBATCH --time=00:30:00
 #SBATCH --output=results/tests-%j.log
-##SBATCH --partition=<раздел>
+#SBATCH --partition=cascade
 set -uo pipefail
 cd "${SLURM_SUBMIT_DIR:-.}"
 source bench/env.sh

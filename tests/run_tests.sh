@@ -14,8 +14,6 @@
 #
 # Пример на суперкомпьютере (одна нода, 8 ядер):
 #   sbatch -N1 -n8 -t 00:20:00 --wrap "tests/run_tests.sh"
-# Проверка только Python-версии без MPI (имитация процессов потоками):
-#   IMPLS=py PY_MPIRUN="python3 tests/fake_mpirun.py -np" tests/run_tests.sh
 set -uo pipefail
 cd "$(dirname "$0")/.."
 
@@ -47,8 +45,9 @@ run_one() { # impl p test mode аргументы...
     local impl=$1 p=$2 test=$3 mode=$4
     shift 4
     local x="$OUT/${impl}_p${p}_${test}_${mode}.x.bin"
+    # </dev/null: mpirun читает stdin и иначе съест список тестов из manifest.txt
     # shellcheck disable=SC2046
-    $(cmd_for "$impl" "$p") "$@" --block "$BLOCK" --output "$x" >>"$OUT/log.txt" 2>&1
+    $(cmd_for "$impl" "$p") "$@" --block "$BLOCK" --output "$x" </dev/null >>"$OUT/log.txt" 2>&1
     local code=$?
     echo "$impl $p $test $mode $code" >>"$OUT/codes.txt"
     printf '%-9s P=%-3s %-28s %-4s код %s\n' "$impl" "$p" "$test" "$mode" "$code"

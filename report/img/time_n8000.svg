@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="64" y="26" font-size="16" font-weight="600" fill="#191919">Время решения, n = 8000</text>
+<text x="64" y="46" font-size="12" fill="#666666">все 4 реализации; 1 исполнитель = своя же реализация на p = 1</text>
+<line x1="64" x2="592" y1="348.0" y2="348.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="352.0" font-size="11" fill="#666666" text-anchor="end">1</text>
+<line x1="64" x2="592" y1="253.3" y2="253.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="257.3" font-size="11" fill="#666666" text-anchor="end">10</text>
+<line x1="64" x2="592" y1="158.7" y2="158.7" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="162.7" font-size="11" fill="#666666" text-anchor="end">100</text>
+<line x1="64" x2="592" y1="64.0" y2="64.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="56" y="68.0" font-size="11" fill="#666666" text-anchor="end">1000</text>
+<line x1="158.3" x2="158.3" y1="348" y2="352" stroke="#c2c2c2"/>
+<text x="158.3" y="366" font-size="11" fill="#666666" text-anchor="middle">20</text>
+<line x1="252.6" x2="252.6" y1="348" y2="352" stroke="#c2c2c2"/>
+<text x="252.6" y="366" font-size="11" fill="#666666" text-anchor="middle">40</text>
+<line x1="346.9" x2="346.9" y1="348" y2="352" stroke="#c2c2c2"/>
+<text x="346.9" y="366" font-size="11" fill="#666666" text-anchor="middle">60</text>
+<line x1="441.1" x2="441.1" y1="348" y2="352" stroke="#c2c2c2"/>
+<text x="441.1" y="366" font-size="11" fill="#666666" text-anchor="middle">80</text>
+<line x1="535.4" x2="535.4" y1="348" y2="352" stroke="#c2c2c2"/>
+<text x="535.4" y="366" font-size="11" fill="#666666" text-anchor="middle">100</text>
+<line x1="64" x2="592" y1="348" y2="348" stroke="#c2c2c2" stroke-width="1"/>
+<text x="328.0" y="390" font-size="12" fill="#666666" text-anchor="middle">число потоков / процессов p</text>
+<text x="16" y="206.0" font-size="12" fill="#666666" text-anchor="middle" transform="rotate(-90 16 206.0)">время, с (лог. шкала)</text>
+<polyline points="68.7,151.9 73.4,177.0 82.9,202.0 101.7,212.7 120.6,216.3 139.4,216.6 177.1,216.7 214.9,229.7 252.6,239.8 290.3,247.1" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="68.7" cy="151.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=1: 118</title></circle>
+<circle cx="73.4" cy="177.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=2: 64</title></circle>
+<circle cx="82.9" cy="202.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=4: 34.8</title></circle>
+<circle cx="101.7" cy="212.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=8: 26.9</title></circle>
+<circle cx="120.6" cy="216.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=12: 24.6</title></circle>
+<circle cx="139.4" cy="216.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=16: 24.4</title></circle>
+<circle cx="177.1" cy="216.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=24: 24.4</title></circle>
+<circle cx="214.9" cy="229.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=32: 17.8</title></circle>
+<circle cx="252.6" cy="239.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=40: 13.9</title></circle>
+<circle cx="290.3" cy="247.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>C + pthreads, p=48: 11.6</title></circle>
+<polyline points="68.7,152.0 73.4,177.0 82.9,196.0 101.7,213.2 120.6,213.8 139.4,215.1 177.1,215.8 214.9,229.5 252.6,238.8 290.3,244.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="68.7" cy="152.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=1: 118</title></circle>
+<circle cx="73.4" cy="177.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=2: 64</title></circle>
+<circle cx="82.9" cy="196.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=4: 40.3</title></circle>
+<circle cx="101.7" cy="213.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=8: 26.5</title></circle>
+<circle cx="120.6" cy="213.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=12: 26.2</title></circle>
+<circle cx="139.4" cy="215.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=16: 25.3</title></circle>
+<circle cx="177.1" cy="215.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=24: 24.9</title></circle>
+<circle cx="214.9" cy="229.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=32: 17.9</title></circle>
+<circle cx="252.6" cy="238.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=40: 14.2</title></circle>
+<circle cx="290.3" cy="244.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>C + OpenMP, p=48: 12.6</title></circle>
+<polyline points="68.7,151.8 73.4,170.5 82.9,194.6 101.7,207.8 139.4,213.8 196.0,221.6 214.9,228.8 290.3,247.8 328.0,253.7 365.7,261.8 460.0,272.3 516.6,279.3 592.0,288.5" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="68.7" cy="151.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=1: 118</title></circle>
+<circle cx="73.4" cy="170.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=2: 75.1</title></circle>
+<circle cx="82.9" cy="194.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=4: 41.7</title></circle>
+<circle cx="101.7" cy="207.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=8: 30.3</title></circle>
+<circle cx="139.4" cy="213.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=16: 26.2</title></circle>
+<circle cx="196.0" cy="221.6" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=28: 21.6</title></circle>
+<circle cx="214.9" cy="228.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=32: 18.2</title></circle>
+<circle cx="290.3" cy="247.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=48: 11.4</title></circle>
+<circle cx="328.0" cy="253.7" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=56: 9.92</title></circle>
+<circle cx="365.7" cy="261.8" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=64: 8.13</title></circle>
+<circle cx="460.0" cy="272.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=84: 6.3</title></circle>
+<circle cx="516.6" cy="279.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=96: 5.32</title></circle>
+<circle cx="592.0" cy="288.5" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>C + MPI, p=112: 4.25</title></circle>
+<circle cx="606" cy="244.0" r="4" fill="#f47230"/>
+<text x="614" y="248.0" font-size="12" fill="#191919">C + OpenMP</text>
+<circle cx="606" cy="259.0" r="4" fill="#257de0"/>
+<text x="614" y="263.0" font-size="12" fill="#191919">C + pthreads</text>
+<circle cx="606" cy="288.5" r="4" fill="#00b894"/>
+<text x="614" y="292.5" font-size="12" fill="#191919">C + MPI</text>
+</svg>

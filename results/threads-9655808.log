@@ -1,0 +1,181 @@
++ bin/gauss_pthreads -t 1 --pin --gen 2000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 2000
++ bin/gauss_pthreads -t 1 --pin --gen 2000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 2000
++ bin/gauss_pthreads -t 1 --pin --gen 2000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 2000
++ bin/gauss_pthreads -t 2 --pin --gen 2000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 2000
++ bin/gauss_pthreads -t 2 --pin --gen 2000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 2000
++ bin/gauss_pthreads -t 2 --pin --gen 2000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 2000
++ bin/gauss_pthreads -t 4 --pin --gen 2000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 2000
++ bin/gauss_pthreads -t 4 --pin --gen 2000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 2000
++ bin/gauss_pthreads -t 4 --pin --gen 2000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 2000
++ bin/gauss_pthreads -t 8 --pin --gen 2000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 2000
++ bin/gauss_pthreads -t 8 --pin --gen 2000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 2000
++ bin/gauss_pthreads -t 8 --pin --gen 2000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 2000
++ bin/gauss_pthreads -t 12 --pin --gen 2000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 2000
++ bin/gauss_pthreads -t 12 --pin --gen 2000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 2000
++ bin/gauss_pthreads -t 12 --pin --gen 2000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 2000
++ bin/gauss_pthreads -t 16 --pin --gen 2000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 2000
++ bin/gauss_pthreads -t 16 --pin --gen 2000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 2000
++ bin/gauss_pthreads -t 16 --pin --gen 2000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 2000
++ bin/gauss_pthreads -t 24 --pin --gen 2000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 2000
++ bin/gauss_pthreads -t 24 --pin --gen 2000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 2000
++ bin/gauss_pthreads -t 24 --pin --gen 2000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 2000
++ bin/gauss_pthreads -t 32 --pin --gen 2000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 2000
++ bin/gauss_pthreads -t 32 --pin --gen 2000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 2000
++ bin/gauss_pthreads -t 32 --pin --gen 2000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 2000
++ bin/gauss_pthreads -t 40 --pin --gen 2000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 2000
++ bin/gauss_pthreads -t 40 --pin --gen 2000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 2000
++ bin/gauss_pthreads -t 40 --pin --gen 2000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 2000
++ bin/gauss_pthreads -t 48 --pin --gen 2000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 2000
++ bin/gauss_pthreads -t 48 --pin --gen 2000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 2000
++ bin/gauss_pthreads -t 48 --pin --gen 2000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 2000
++ bin/gauss_pthreads -t 1 --pin --gen 4000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 4000
++ bin/gauss_pthreads -t 1 --pin --gen 4000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 4000
++ bin/gauss_pthreads -t 1 --pin --gen 4000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 4000
++ bin/gauss_pthreads -t 2 --pin --gen 4000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 4000
++ bin/gauss_pthreads -t 2 --pin --gen 4000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 4000
++ bin/gauss_pthreads -t 2 --pin --gen 4000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 4000
++ bin/gauss_pthreads -t 4 --pin --gen 4000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 4000
++ bin/gauss_pthreads -t 4 --pin --gen 4000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 4000
++ bin/gauss_pthreads -t 4 --pin --gen 4000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 4000
++ bin/gauss_pthreads -t 8 --pin --gen 4000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 4000
++ bin/gauss_pthreads -t 8 --pin --gen 4000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 4000
++ bin/gauss_pthreads -t 8 --pin --gen 4000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 4000
++ bin/gauss_pthreads -t 12 --pin --gen 4000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 4000
++ bin/gauss_pthreads -t 12 --pin --gen 4000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 4000
++ bin/gauss_pthreads -t 12 --pin --gen 4000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 4000
++ bin/gauss_pthreads -t 16 --pin --gen 4000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 4000
++ bin/gauss_pthreads -t 16 --pin --gen 4000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 4000
++ bin/gauss_pthreads -t 16 --pin --gen 4000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 4000
++ bin/gauss_pthreads -t 24 --pin --gen 4000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 4000
++ bin/gauss_pthreads -t 24 --pin --gen 4000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 4000
++ bin/gauss_pthreads -t 24 --pin --gen 4000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 4000
++ bin/gauss_pthreads -t 32 --pin --gen 4000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 4000
++ bin/gauss_pthreads -t 32 --pin --gen 4000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 4000
++ bin/gauss_pthreads -t 32 --pin --gen 4000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 4000
++ bin/gauss_pthreads -t 40 --pin --gen 4000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 4000
++ bin/gauss_pthreads -t 40 --pin --gen 4000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 4000
++ bin/gauss_pthreads -t 40 --pin --gen 4000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 4000
++ bin/gauss_pthreads -t 48 --pin --gen 4000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 4000
++ bin/gauss_pthreads -t 48 --pin --gen 4000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 4000
++ bin/gauss_pthreads -t 48 --pin --gen 4000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 4000
++ bin/gauss_pthreads -t 1 --pin --gen 8000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 8000
++ bin/gauss_pthreads -t 1 --pin --gen 8000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 8000
++ bin/gauss_pthreads -t 1 --pin --gen 8000
++ env OMP_NUM_THREADS=1 bin/gauss_omp -t 1 --gen 8000
++ bin/gauss_pthreads -t 2 --pin --gen 8000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 8000
++ bin/gauss_pthreads -t 2 --pin --gen 8000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 8000
++ bin/gauss_pthreads -t 2 --pin --gen 8000
++ env OMP_NUM_THREADS=2 bin/gauss_omp -t 2 --gen 8000
++ bin/gauss_pthreads -t 4 --pin --gen 8000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 8000
++ bin/gauss_pthreads -t 4 --pin --gen 8000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 8000
++ bin/gauss_pthreads -t 4 --pin --gen 8000
++ env OMP_NUM_THREADS=4 bin/gauss_omp -t 4 --gen 8000
++ bin/gauss_pthreads -t 8 --pin --gen 8000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 8000
++ bin/gauss_pthreads -t 8 --pin --gen 8000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 8000
++ bin/gauss_pthreads -t 8 --pin --gen 8000
++ env OMP_NUM_THREADS=8 bin/gauss_omp -t 8 --gen 8000
++ bin/gauss_pthreads -t 12 --pin --gen 8000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 8000
++ bin/gauss_pthreads -t 12 --pin --gen 8000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 8000
++ bin/gauss_pthreads -t 12 --pin --gen 8000
++ env OMP_NUM_THREADS=12 bin/gauss_omp -t 12 --gen 8000
++ bin/gauss_pthreads -t 16 --pin --gen 8000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 8000
++ bin/gauss_pthreads -t 16 --pin --gen 8000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 8000
++ bin/gauss_pthreads -t 16 --pin --gen 8000
++ env OMP_NUM_THREADS=16 bin/gauss_omp -t 16 --gen 8000
++ bin/gauss_pthreads -t 24 --pin --gen 8000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 8000
++ bin/gauss_pthreads -t 24 --pin --gen 8000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 8000
++ bin/gauss_pthreads -t 24 --pin --gen 8000
++ env OMP_NUM_THREADS=24 bin/gauss_omp -t 24 --gen 8000
++ bin/gauss_pthreads -t 32 --pin --gen 8000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 8000
++ bin/gauss_pthreads -t 32 --pin --gen 8000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 8000
++ bin/gauss_pthreads -t 32 --pin --gen 8000
++ env OMP_NUM_THREADS=32 bin/gauss_omp -t 32 --gen 8000
++ bin/gauss_pthreads -t 40 --pin --gen 8000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 8000
++ bin/gauss_pthreads -t 40 --pin --gen 8000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 8000
++ bin/gauss_pthreads -t 40 --pin --gen 8000
++ env OMP_NUM_THREADS=40 bin/gauss_omp -t 40 --gen 8000
++ bin/gauss_pthreads -t 48 --pin --gen 8000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 8000
++ bin/gauss_pthreads -t 48 --pin --gen 8000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 8000
++ bin/gauss_pthreads -t 48 --pin --gen 8000
++ env OMP_NUM_THREADS=48 bin/gauss_omp -t 48 --gen 8000
+Готово: results/threads-9655808.csv

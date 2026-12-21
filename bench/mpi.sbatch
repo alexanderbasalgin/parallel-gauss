@@ -1,15 +1,17 @@
 #!/bin/bash
 # Замеры C+MPI и Python+MPI: 1..112 процессов.
-# Укажите число узлов так, чтобы на них было не меньше 112 ядер
-# (например, -N 4 для узлов по 28 ядер или -N 3 для узлов по 48 ядер):
-#   sbatch -N 4 bench/mpi.sbatch                      (из корня проекта)
-#   N_LIST="8000" PROCS="1 28 56 112" sbatch -N 4 bench/mpi.sbatch
+# 3 узла cascade по 48 ядер (144 места), процессы заполняют узлы по порядку:
+# до 48 - один узел, 49..96 - два, 97..112 - три.
+#   sbatch bench/mpi.sbatch                           (из корня проекта)
+#   IMPLS=py N_LIST="2000 4000" sbatch bench/mpi.sbatch
 #SBATCH --job-name=gauss-mpi
-#SBATCH --ntasks=112
+#SBATCH --nodes=3
+#SBATCH --ntasks-per-node=48
+#SBATCH --hint=nomultithread
 #SBATCH --exclusive
 #SBATCH --time=06:00:00
 #SBATCH --output=results/mpi-%j.log
-##SBATCH --partition=<раздел>
+#SBATCH --partition=cascade
 set -uo pipefail
 cd "${SLURM_SUBMIT_DIR:-.}"
 source bench/env.sh

@@ -1,0 +1,91 @@
+date: 2026-12-20T23:59:11+0300
+host: n06p002  job: 9655810  nodes: n06p[002-004]
+Thread(s) per core:    2
+Core(s) per socket:    24
+Socket(s):             2
+NUMA node(s):          2
+Model name:            Intel(R) Xeon(R) Platinum 8268 CPU @ 2.90GHz
+L3 cache:              36608K
+              total        used        free      shared  buff/cache   available
+Mem:            187          13         171           0           2         172
+gcc (GCC) 11.2.0
+mpirun (Open MPI) 4.1.6
+numpy 2.4.6 mpi4py 4.1.2
+RESULT impl=py n=2000 p=1 time=5.757708 gflops=0.928 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=1 time=5.978385 gflops=0.893 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=1 time=5.924104 gflops=0.902 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=2 time=4.086741 gflops=1.307 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=2 time=4.104522 gflops=1.301 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=2 time=3.990844 gflops=1.338 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=4 time=2.177187 gflops=2.453 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=4 time=2.233560 gflops=2.391 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=4 time=2.234667 gflops=2.390 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=8 time=1.343594 gflops=3.975 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=8 time=1.369775 gflops=3.899 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=8 time=1.363168 gflops=3.918 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=16 time=0.897559 gflops=5.951 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=16 time=0.888993 gflops=6.008 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=16 time=0.887157 gflops=6.021 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=28 time=0.643674 gflops=8.298 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=28 time=0.585315 gflops=9.126 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=28 time=0.632229 gflops=8.448 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=32 time=0.580323 gflops=9.204 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=32 time=0.557402 gflops=9.583 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=32 time=0.538305 gflops=9.923 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=48 time=0.437858 gflops=12.199 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=48 time=0.432115 gflops=12.361 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=48 time=0.437453 gflops=12.210 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=56 time=2.541778 gflops=2.101 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=56 time=3.710304 gflops=1.440 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=56 time=1.439055 gflops=3.712 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=64 time=5.628949 gflops=0.949 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=64 time=5.021754 gflops=1.064 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=64 time=1.332554 gflops=4.008 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=84 time=3.694339 gflops=1.446 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=84 time=3.855414 gflops=1.385 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=84 time=4.017498 gflops=1.330 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=96 time=3.379398 gflops=1.581 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=96 time=3.013336 gflops=1.773 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=96 time=3.118717 gflops=1.713 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=112 time=3.399796 gflops=1.571 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=112 time=3.651351 gflops=1.463 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=2000 p=112 time=4.510467 gflops=1.184 resid=1.698e-15 hpl=3.823e-03 err=1.291e-12 status=ok
+RESULT impl=py n=4000 p=1 time=35.947660 gflops=1.188 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=1 time=35.908917 gflops=1.189 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=1 time=36.385918 gflops=1.173 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=2 time=24.120533 gflops=1.770 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=2 time=20.352231 gflops=2.098 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=2 time=23.553884 gflops=1.813 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=4 time=12.491245 gflops=3.418 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=4 time=12.630273 gflops=3.381 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=4 time=13.114474 gflops=3.256 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=8 time=7.552864 gflops=5.653 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=8 time=7.516794 gflops=5.680 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=8 time=7.616863 gflops=5.606 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=16 time=6.396662 gflops=6.675 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=16 time=6.425511 gflops=6.645 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=16 time=6.307301 gflops=6.770 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=28 time=5.842728 gflops=7.308 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=28 time=5.829530 gflops=7.325 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=28 time=5.845360 gflops=7.305 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=32 time=5.083853 gflops=8.399 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=32 time=5.045371 gflops=8.463 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=32 time=5.119881 gflops=8.340 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=48 time=3.108281 gflops=13.737 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=48 time=3.150152 gflops=13.554 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=48 time=3.175930 gflops=13.444 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=56 time=7.516657 gflops=5.681 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=56 time=12.751124 gflops=3.349 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=56 time=7.646223 gflops=5.584 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=64 time=15.961098 gflops=2.675 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=64 time=4.811371 gflops=8.875 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=64 time=10.381613 gflops=4.113 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=84 time=11.361924 gflops=3.758 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=84 time=12.417544 gflops=3.439 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=84 time=11.502511 gflops=3.712 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=96 time=10.690796 gflops=3.994 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=96 time=10.936709 gflops=3.904 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=96 time=9.226606 gflops=4.628 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=112 time=10.022864 gflops=4.260 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=112 time=11.393210 gflops=3.748 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok
+RESULT impl=py n=4000 p=112 time=13.841043 gflops=3.085 resid=2.869e-15 hpl=3.230e-03 err=1.269e-11 status=ok

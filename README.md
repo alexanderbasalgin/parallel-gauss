@@ -1,105 +1,72 @@
-# Решение СЛАУ с заполненной матрицей методом Гаусса: pthreads, OpenMP, MPI, Python + MPI
+# Решение СЛАУ методом Гаусса: pthreads, OpenMP, MPI, Python + MPI
 
-Метод Гаусса с выбором главного элемента по столбцу в четырёх реализациях,
-набор тестов с эталоном (NumPy/LAPACK и MATLAB), скрипты замеров для
-суперкомпьютера (Slurm) и отчёт. Отчёт: [REPORT.md](REPORT.md).
+Лабораторная работа по параллельному программированию, вариант 4: решение системы линейных
+уравнений с заполненной матрицей методом исключения Гаусса с выбором главного элемента.
+Отчёт с результатами замеров: [REPORT.md](REPORT.md), запись запуска: [report/screencast.mp4](report/screencast.mp4).
 
-| Реализация | Файл | Запуск |
-|---|---|---|
-| C + pthreads | [src/gauss_pthreads.c](src/gauss_pthreads.c) | `bin/gauss_pthreads -t 8 --gen 4000` |
-| C + OpenMP | [src/gauss_omp.c](src/gauss_omp.c) | `OMP_NUM_THREADS=8 bin/gauss_omp --gen 4000` |
-| C + MPI | [src/gauss_mpi.c](src/gauss_mpi.c) | `mpirun -np 8 bin/gauss_mpi --gen 4000` |
-| Python + MPI | [python/gauss_mpi.py](python/gauss_mpi.py) | `mpirun -np 8 python3 python/gauss_mpi.py --gen 4000` |
-
-## Структура
+| Реализация | Файл |
+|---|---|
+| C + pthreads | [src/gauss_pthreads.c](src/gauss_pthreads.c) |
+| C + OpenMP | [src/gauss_omp.c](src/gauss_omp.c) |
+| C + MPI | [src/gauss_mpi.c](src/gauss_mpi.c) |
+| Python + MPI | [python/gauss_mpi.py](python/gauss_mpi.py) |
 
 ```
-src/          C: общий модуль common.c/h и три реализации
-python/       Python + mpi4py + NumPy
-tests/        make_tests.py (набор и эталон), run_tests.sh (прогон), check.py (сверка),
-              fake_mpirun.py (проверка Python-версии без MPI)
-matlab/       модель алгоритма и эталон в MATLAB/Octave
-bench/        env.sh (модули кластера), *.sbatch (замеры и тесты), make_report.py (таблицы и графики)
-results/      CSV и логи замеров
-report/img/   графики для отчёта
-demo.sh       прогон всех 4 реализаций для скринкаста
+src/       реализации на C и общий модуль common.c
+python/    реализация на Python (mpi4py, NumPy)
+tests/     генератор тестов с эталоном, прогон и проверка
+matlab/    модель алгоритма и эталон в MATLAB
+bench/     окружение кластера, задания Slurm, графики
+results/   результаты тестов и замеров на суперкомпьютере
+report/    графики и запись запуска
+demo.sh    запуск всех четырёх реализаций
 ```
 
-## Параметры программ
-
-Все четыре программы принимают одинаковые параметры:
-
-```
---gen N [--seed S]   случайная система N x N, a_ij в [-1, 1), точное решение x_i = 1 + (i mod 10)/10
---input FILE         система из файла: int64 n, A по строкам (float64), b (little-endian)
---output FILE        записать решение: int64 n, x
---block B            блок обратного хода (по умолчанию 64)
---no-check           не считать невязку
--t T, --pin          число потоков и привязка к ядрам (pthreads, OpenMP)
-```
-
-Каждая программа печатает строку для скриптов:
-
-```
-RESULT impl=mpi n=4000 p=8 time=1.234567 gflops=34.6 resid=1.2e-17 hpl=2.1e-02 err=3.4e-13 status=ok
-```
-
-- `time`: время прямого и обратного хода без генерации матрицы;
-- `resid`: относительная невязка ||Ax-b|| / (||A|| ||x|| + ||b||);
-- `hpl`: критерий HPL resid/(n eps), должен быть < 16;
-- `err`: ||x - x_true|| / ||x_true|| (только для `--gen`).
-
-Если матрица вырождена, программа сообщает об этом и завершается с кодом 2.
-
-## На суперкомпьютере
+## Сборка и запуск
 
 ```bash
-# 1. Окружение: поправить модули и команду MPI под кластер
-vim bench/env.sh
+make
+bin/gauss_pthreads -t 8 --gen 4000
+OMP_NUM_THREADS=8 bin/gauss_omp --gen 4000
+mpirun -np 8 bin/gauss_mpi --gen 4000
+mpirun -np 8 python3 python/gauss_mpi.py --gen 4000
+```
+
+Параметры у всех программ одинаковые: `--gen N` (случайная система N × N с известным решением)
+или `--input FILE` (система из файла), `--output FILE` (записать решение), `-t T` и `--pin`
+(число потоков и привязка к ядрам). Программа печатает строку `RESULT` с временем, невязкой и
+ошибкой решения. Для вырожденной матрицы код возврата 2.
+
+## Запуск на суперкомпьютере
+
+Раздел cascade, модули подключаются в [bench/env.sh](bench/env.sh).
+
+```bash
 source bench/env.sh
-python3 -c "import numpy, mpi4py"      # если mpi4py нет: python3 -m pip install --user mpi4py
+python3 -m pip install --user numpy
+python3 -m pip install --user --no-binary=mpi4py mpi4py
 
-# 2. Сборка (лучше на счётном узле: в Makefile стоит -march=native)
-srun -N1 make -B                        # или make ARCH=
-
-# 3. Тесты: 4 реализации x P = 1, 2, 3, 4, 8 x 20 тестов
-sbatch bench/tests.sbatch               # итог в results/tests-<job>.md
-
-# 4. Замеры
-sbatch bench/threads.sbatch             # pthreads и OpenMP, 1..48 потоков
-sbatch -N 4 bench/mpi.sbatch            # C+MPI и Python+MPI, 1..112 процессов (узлов на 112 ядер)
-
-# 5. Таблицы и графики в REPORT.md
-python3 bench/make_report.py
-
-# 6. Скринкаст
-salloc -N1 --exclusive -t 00:30:00
-./demo.sh
+sbatch bench/tests.sbatch                              # тесты: 4 реализации × P = 1, 2, 3, 4, 8
+sbatch bench/threads.sbatch                            # pthreads и OpenMP, 1-48 потоков
+IMPLS=mpi sbatch bench/mpi.sbatch                      # C + MPI, 1-112 процессов
+IMPLS=py N_LIST="2000 4000" sbatch bench/mpi.sbatch    # Python + MPI
+python3 bench/make_report.py                           # графики и results/summary.md
 ```
 
-Размеры и списки потоков/процессов задаются переменными: `N_LIST`, `THREADS`,
-`PROCS`, `REPS`, например `N_LIST="8000" REPS=1 sbatch bench/threads.sbatch`.
-
-## Проверка без кластера
+Запись запуска делалась на выделенном узле:
 
 ```bash
-python3 tests/make_tests.py
-IMPLS=py PY_MPIRUN="python3 tests/fake_mpirun.py -np" tests/run_tests.sh
+salloc -N1 -p cascade --exclusive -t 00:30:00
+ssh <узел>
+cd parallel-gauss && ./demo.sh
 ```
 
-`fake_mpirun.py` запускает P экземпляров Python-версии в потоках одного
-интерпретатора, коллективные операции работают через общий барьер. Время при
-этом смысла не имеет, проверяется только логика: распределение строк, выбор
-главного элемента, блочный обратный ход.
+## Тесты
 
-В MATLAB или Octave (из папки `matlab/`):
-
-```matlab
-make_tests                        % тесты и эталон A\b в matlab/data
-run_model                         % модель алгоритма против A\b
-run_model('../tests/data', 64, 8) % то же на NumPy-наборе
-check_results('data', '../tests/out_matlab')  % сверка решений программ
+```bash
+python3 tests/make_tests.py     # 20 тестов и эталон numpy.linalg.solve в tests/data
+tests/run_tests.sh              # все реализации при P = 1, 2, 3, 4, 8 и сверка с эталоном
 ```
 
-Чтобы прогнать программы на наборе MATLAB, скопируйте `matlab/data` на кластер и запустите
-`DATA=matlab/data OUT=tests/out_matlab tests/run_tests.sh`.
+В MATLAB (из папки `matlab/`): `make_tests` строит тесты и эталон `A\b`, `run_model` сверяет
+модель алгоритма с эталоном, `check_results('data', '../tests/out_matlab')` проверяет решения программ.
