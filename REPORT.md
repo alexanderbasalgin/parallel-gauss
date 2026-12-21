@@ -83,6 +83,8 @@ $r \bmod P$. Так у каждого исполнителя остаётся п
 
 [Запись запуска четырёх реализаций](report/screencast.mp4)
 
+https://github.com/user-attachments/assets/7a0fdbf3-49dc-4ab2-aec9-3ee674e2ee5d
+
 ## Как проводились замеры
 
 Замеры выполнены в разделе cascade суперкомпьютера СПбПУ. Узел: 2 процессора Intel Xeon
